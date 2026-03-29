@@ -1,0 +1,11 @@
+# Core OpenAI Agents SDK
+openai-agents>=0.0.1  # Core SDK with built-in MCP support
+
+# Environment & Configuration
+python-dotenv>=1.0.0  # To load your OPENAI_API_KEY from a .env file
+
+# Asynchronous Support (Required for the SDK's Runner)
+asyncio>=3.4.3
+
+# Optional: Common MCP Helper (if building custom servers)
+mcp>=1.0.0            # Model Context Protocol Python SDK
